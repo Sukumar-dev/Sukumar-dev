@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About me
 
-<img align="right" width="290" alt="Illustration of a developer at a dual-monitor workstation" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" width="290" alt="Laptop displaying code in a blue-lit workspace" src="https://images.pexels.com/photos/6424590/pexels-photo-6424590.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" />
 
 🎓 I'm pursuing a **B.Tech in Computer Science Engineering (AI & ML)** at Vaagdevi College of Engineering in Warangal.
 
