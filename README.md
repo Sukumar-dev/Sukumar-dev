@@ -11,6 +11,28 @@
 
 I'm a Computer Science Engineering student specializing in AI and Machine Learning at Vaagdevi College of Engineering in Warangal, India. I build web applications with REST APIs, relational databases, and real-time browser features. I'm also developing my skills in data analytics, data science, and applied machine learning.
 
+## Technical skills
+
+### Programming languages
+
+TypeScript · JavaScript · Python · SQL
+
+### Backend & APIs
+
+Node.js · Express · REST APIs · Prisma · OpenID Connect
+
+### Frontend & real-time web
+
+React · Vite · WebRTC · Socket.IO
+
+### Databases
+
+PostgreSQL · MySQL
+
+### Testing
+
+Vitest · Supertest · Playwright
+
 ## Selected projects
 
 ### [MeFit](https://github.com/Sukumar-dev/MeFit) · Fitness planning and tracking
@@ -33,14 +55,6 @@ A full-stack catalog for finding, comparing, and shortlisting themes by business
 
 **React · Vite · Node.js · Express**
 
-## Technical skills
-
-![TypeScript](https://img.shields.io/badge/TypeScript-12566C?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-12566C?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-12566C?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-12566C?style=flat-square&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12566C?style=flat-square&logo=postgresql&logoColor=white)
-
-- **Languages and data** · TypeScript, JavaScript, Python, SQL, PostgreSQL, MySQL
-- **Web and backend** · React, Vite, Node.js, Express, REST APIs, Prisma
-- **Real-time, identity, and testing** · WebRTC, Socket.IO, OpenID Connect, Vitest, Supertest, Playwright
-
 ## Currently learning
 
 - **Data analytics** · Python for data cleaning, SQL for analysis, and Excel and Power BI for dashboards.
@@ -58,8 +72,5 @@ A full-stack catalog for finding, comparing, and shortlisting themes by business
 [View certificates and supporting documents](https://sukumar-dev.github.io/portfolio/#certificates)
 
 ## GitHub activity
-
-<p align="center"><a href="https://github.com/Sukumar-dev#js-contribution-activity"><img width="100%" alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sukumar-dev&amp;theme=tokyonight" /></a></p>
-<p align="center"><a href="https://github.com/Sukumar-dev#js-contribution-activity"><img width="470" alt="Total GitHub contributions, current streak, and longest streak" src="https://streak-stats.demolab.com?user=Sukumar-dev&amp;theme=tokyonight&amp;hide_border=true" /></a></p>
 
 [GitHub contribution history](https://github.com/Sukumar-dev#js-contribution-activity) · [Browse public repositories](https://github.com/Sukumar-dev?tab=repositories)
